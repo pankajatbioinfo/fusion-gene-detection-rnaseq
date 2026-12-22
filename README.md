@@ -65,10 +65,3 @@ environment.yml                      Conda environment
 ```
 
 `run_pipeline.sh` is a cleaned-up version of the original script. It uses STAR because Arriba reads the chimeric alignments that STAR produces. The results above come from the original project work and have not been regenerated with it.
-
-## Team
-
-- Vishma Pratim Das
-- Pankaj Kumar
-- Heeram Hashmi
-- Mayuri Dhakane
