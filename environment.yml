@@ -1,0 +1,9 @@
+name: fusion-genes
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - sra-tools
+  - star>=2.7.10a
+  - samtools>=1.10
+  - arriba>=2.4
