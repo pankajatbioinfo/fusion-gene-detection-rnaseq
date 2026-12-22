@@ -2,7 +2,7 @@
 
 Finding fusion genes formed by structural variation during cancer development, using RNA-seq libraries from GEO dataset [GSE241942](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE241942).
 
-FOMB course project, Group 06.
+
 
 ## Questions
 
